@@ -42,6 +42,10 @@ Power BI dashboard with three pages: executive summary, operations diagnosis, an
 * **Truncated periods.** August 2018 is incomplete in the data (last order Aug 29) and November 2016 has no delivered orders; both are excluded from month-to-month comparisons and the reason is stated, not hidden.
 * **Delivered orders only** for revenue and late-rate analysis (96,478 of 99,441 orders).
 
+## Data source
+
+[Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) on Kaggle, ~100k anonymized real orders from 2016–2018, licensed CC BY-NC-SA 4.0. Raw CSVs are not included in this repository; download them from Kaggle and place them in `data/raw/` to reproduce the analysis.
+
 ## Repository structure
 
 ```text
