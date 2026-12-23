@@ -22,9 +22,9 @@ An end-to-end data analysis of **99,441 real orders** from Olist, a Brazilian e-
 
 Power BI dashboard with three pages: executive summary, operations diagnosis, and the category check.
 
-![01_Executive](powerbi/screenshots/01_Executive.png)
-![02_Operations](powerbi/screenshots/02_Operations.png)
-![03_Categories](powerbi/screenshots/03_Categories.png)
+![01_Executive](Powerbi/screenshots/01_Executive.png)
+![02_Operations](Powerbi/screenshots/02_Operations.png)
+![03_Categories](Powerbi/screenshots/03_Categories.png)
 
 ## How this was built
 
